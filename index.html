@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brian Dueñas | Cloud sales and pre-sales · Madrid</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#142f39;background:#faf9f4;font:17px/1.55 system-ui,sans-serif}
+main{width:min(94%,990px);margin:auto;padding:0 3% 3rem}
+header,footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;padding:24px 0}
+header,section,footer{border-top:1px solid #adc1bd}
+header{border-top:6px solid #12675e;border-bottom:1px solid #adc1bd}
+a{color:#075e55;text-underline-offset:5px}
+small,h2,summary{font:600 .82rem/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.08em;color:#12675e}
+h1{font:500 clamp(3rem,10vw,6.6rem)/1 Georgia,serif;letter-spacing:-.055em;margin:12px 0 20px}
+.hero{padding:clamp(34px,6vw,72px) 0}
+.hero p{font-size:clamp(1.13rem,2vw,1.42rem);max-width:60ch;margin:0}
+section{display:grid;grid-template-columns:24% 1fr;padding:30px 0;gap:18px}
+h2,h3,p{margin:0}h3{font-size:1.26rem;line-height:1.35}
+article+article{margin-top:24px}
+article p{margin-top:8px;color:#36505b}
+details{margin-top:18px;padding:16px;background:#e4efea}
+summary{cursor:pointer}summary:hover{text-decoration:underline}
+@media(max-width:650px){section{display:block}h2{margin-bottom:14px}}
+@media print{body{font-size:11pt;background:white}main{width:100%}.hero,section,header,footer{padding:14px 0}h1{font-size:42pt}details{display:none}article{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+<header><strong>Madrid, Spain · English &amp; Spanish</strong><a href="https://github.com/brianduenas-cloud">GitHub ↗</a></header>
+<div class="hero">
+<small>Cloud sales &amp; pre-sales</small>
+<h1>Brian Dueñas</h1>
+<p>For nine years at Madrid Airport, I’ve helped international customers compare options and choose what fits their trip. I’m bringing that experience to cloud sales, where I want to help customers understand what an architecture will cost and why it fits their needs.</p>
+</div>
+<section>
+<h2>Certification</h2>
+<article><h3>AWS Certified Solutions Architect – Associate</h3>
+<p>Earned November 2026. Hands-on practice with static hosting on Amazon S3 and serverless integrations using API Gateway, AWS Lambda and DynamoDB.</p></article>
+</section>
+<section>
+<h2>Project in progress</h2>
+<article><h3>Cloud Resume Challenge</h3>
+<p>This résumé is a single HTML file with embedded CSS. It works offline and needs no build tools. The next step is to serve it over HTTPS through Amazon CloudFront with a private S3 origin.</p>
+<details><summary>Why separate the résumé from its visitor counter?</summary>
+<p>A recruiter should still see the full résumé if the counter fails. I plan to load the count separately through API Gateway and Lambda, with DynamoDB storing the total. I’ll test this by blocking the API request and checking that the page remains readable.</p></details></article>
+</section>
+<section>
+<h2>Experience</h2>
+<div><article><h3>Sales &amp; Rental Agent · Europcar</h3>
+<small>Madrid Airport · July 2017 – Present</small>
+<p>I advise customers in English and Spanish, match vehicle options to fleet availability and explain additional services. I’ve exceeded my average revenue per day target in most months and trained colleagues on our sales processes.</p></article>
+<article><h3>Founder · Dueñas Fotografía</h3>
+<p>I work directly with couples to understand their priorities, prepare quotes and deliver wedding photography and films. I manage each project from the first enquiry through final delivery.</p></article></div>
+</section>
+<footer><strong>Brian Dueñas</strong><a href="https://duenasfotografia.com/">Dueñas Fotografía ↗</a></footer>
+</main>
+</body>
+</html>
